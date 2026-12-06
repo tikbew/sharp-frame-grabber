@@ -1,0 +1,11 @@
+# frames and videos are never committed
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mov
+*.avi
+*.mkv
+frames/
+__pycache__/
+*.pyc
